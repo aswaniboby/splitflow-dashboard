@@ -1,16 +1,28 @@
-# React + Vite
+# SplitFlow — Interactive Split-Expense & Finance Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive frontend dashboard built with **React**, **Vite**, **Tailwind CSS**, **Recharts**, and **Lucide Icons** for tracking group/personal expenses, splitting bills, filtering records, visualizing category spending, converting currencies via a live exchange-rate API, and exporting filtered data to CSV.
 
-Currently, two official plugins are available:
+## Live Demo
+👉 **[View Live App on Vercel](https://splitflow-dashboard.vercel.app/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+*(Replace `YOUR_VERCEL_LIVE_URL_HERE` with your actual `https://...vercel.app` link.)*
 
-## React Compiler
+## Features
+- **Expense Splitting & Balances:** Track total group spend, how much you are owed, and how much you owe across members, with one-click settle/unsettle and delete actions.
+- **Add & Split Modal:** Create new expenses with description, amount, date, category, payer, and split participants.
+- **Search & Multi-Filters:** Filter transactions live by title search, category, and member.
+- **Interactive Category Chart:** Dynamic Recharts donut chart that updates automatically with active filters and currency formatting.
+- **Live Currency Conversion:** Switch between `INR`, `USD`, and `EUR` using live rates from `open.er-api.com` (with fallback rates).
+- **CSV Export:** Download currently filtered expenses as `splitflow-expenses.csv`.
+- **Persistence & Accessibility:** Saves state in `localStorage` with semantic landmarks, labels, and keyboard-friendly focus states.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
+- React + Vite
+- Tailwind CSS
+- Recharts
+- Lucide React
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Locally
+```bash
+npm install
+npm run dev
