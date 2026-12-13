@@ -5,7 +5,7 @@ A responsive frontend dashboard built with **React**, **Vite**, **Tailwind CSS**
 ## Live Demo
 👉 **[View Live App on Vercel](https://splitflow-dashboard.vercel.app/)**
 
-*(Replace `YOUR_VERCEL_LIVE_URL_HERE` with your actual `https://...vercel.app` link.)*
+https://splitflow-dashboard.vercel.app/
 
 ## Features
 - **Expense Splitting & Balances:** Track total group spend, how much you are owed, and how much you owe across members, with one-click settle/unsettle and delete actions.
